@@ -1,7 +1,0 @@
-streamlit>=1.33
-nltk
-scikit-learn
-gensim
-matplotlib
-pandas
-numpy
