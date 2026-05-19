@@ -1,0 +1,11 @@
+pip>=24.0
+setuptools>=70
+wheel>=0.43
+streamlit>=1.33
+nltk>=3.8,<4
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.4.2
+matplotlib==3.8.4
+scipy==1.11.4
+gensim==4.3.3
